@@ -942,10 +942,11 @@ wheels = [
 
 [[package]]
 name = "matrix-synapse"
-version = "1.163.2"
+version = "1.167.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "attrs" },
+    { name = "automat" },
     { name = "bcrypt" },
     { name = "bleach" },
     { name = "canonicaljson" },
@@ -985,14 +986,14 @@ dependencies = [
     { name = "urllib3" },
     { name = "zope-interface" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/97/83/be86b413a92893f45f566b77532638aac1da1b48eb282322c1ab76fda8ec/matrix_synapse-1.163.2.tar.gz", hash = "sha256:4583f1cb8ae6e257c67b752148c3f5ec16ccf7d6cc5d8375d88a14ac20f8effe", size = 4531998, upload-time = "2026-10-23T20:14:19.365Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c0/92/80c06f6d0d2a81c6f640f38cb6fb1aa83b955c55c39e821b6639b8c5ce9d/matrix_synapse-1.167.1.tar.gz", hash = "sha256:32cee1ea957308e41df22b7f874cd59aab47584d41fd8ee431437563fb66d038", size = 4742822, upload-time = "2026-12-17T08:54:44.979Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c6/53/3fe44690d5bf276366437f6db7b277285ba09aef3e2a9bf097530897ac07/matrix_synapse-1.163.2-cp310-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:8b1b44119b5b4ff48c8a347dca7b8acf61d29f1d4d26fc916e753f61ffe98d2d", size = 8832360, upload-time = "2026-10-23T20:14:05.176Z" },
-    { url = "https://files.pythonhosted.org/packages/bb/3e/39f7b0bbc0585ed57462f17e2eb1f00289395ff38790143769b91691cb9c/matrix_synapse-1.163.2-cp310-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:6cecae98b6e1b55dd68e689329cf1677cba103d4160c320f04b26bd081ff1558", size = 8751620, upload-time = "2026-10-23T20:14:08.54Z" },
-    { url = "https://files.pythonhosted.org/packages/93/4a/74796eaf6bc4c39082fdc2fd494e1a23fa938d91cb39bb88ef981eb57f16/matrix_synapse-1.163.2-cp310-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:6eb047b05938cfb1ba5eb64f5bfaf5e595dad679b1a405a7e2c267838045cfc1", size = 8900738, upload-time = "2026-10-23T20:14:10.98Z" },
-    { url = "https://files.pythonhosted.org/packages/02/5d/460e181144b4392e02cfa75b3786ae4157269b823730b22c5d2b40c0868a/matrix_synapse-1.163.2-cp310-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:b0a1eb7d746e9356a6b73832908a92401ccba0c44ef371cf8f7b81f305af4594", size = 9026135, upload-time = "2026-10-23T20:14:13.113Z" },
-    { url = "https://files.pythonhosted.org/packages/a5/f0/d34661afa391a534eab91cec434cfbdb82d6027b06c371fe069b39d60285/matrix_synapse-1.163.2-pp311-pypy311_pp73-manylinux_2_28_aarch64.whl", hash = "sha256:08b47beef92c1e25bcb1a4a36ae3c2a4220dfddd183f11918a3382155eb04dea", size = 8831896, upload-time = "2026-10-23T20:14:15.142Z" },
-    { url = "https://files.pythonhosted.org/packages/64/09/05b3550d61b0346e870bb5149599db27bd98a8f0631764d71ef66de304c3/matrix_synapse-1.163.2-pp311-pypy311_pp73-manylinux_2_28_x86_64.whl", hash = "sha256:785df8ab9b9d5dcf6fed39eafa24937b8e18d43f5fccff403485701e275a03b0", size = 8753278, upload-time = "2026-10-23T20:14:17.361Z" },
+    { url = "https://files.pythonhosted.org/packages/30/f7/06b653e1ba70577344c33385e92dc8cc12568f023443f33e56b139830709/matrix_synapse-1.167.1-cp311-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:fa5e590af3335885241e3fe3c90861b73e1fb188fb461f0f568e35ccdd6a515f", size = 9356438, upload-time = "2026-12-17T08:54:31.799Z" },
+    { url = "https://files.pythonhosted.org/packages/70/25/1b0698e696199a1e03cf817bcd76a400627718d957209cace33aa9e7b782/matrix_synapse-1.167.1-cp311-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:3d7afd2cd64990e86aac6c26b1f4619a721192801725cf7bf0389ef0ed9a23b3", size = 9254706, upload-time = "2026-12-17T08:54:34.43Z" },
+    { url = "https://files.pythonhosted.org/packages/db/9e/8e2459879293477953265bcc5bb155ad4cea2ca3a76ff4232e0b5c31b628/matrix_synapse-1.167.1-cp311-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:996b600e894d2e0dc6c0e27214451067547839eee62a6946541a31a6d8001de1", size = 9419127, upload-time = "2026-12-17T08:54:36.869Z" },
+    { url = "https://files.pythonhosted.org/packages/fe/2d/055d07090e0ffc136802ba08718399ca1379c568d3cf1e650193f1e43c1a/matrix_synapse-1.167.1-cp311-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:1508e98e60b2af92b290bc2e5b4d8534e47c49fbe9c63e159132504d87a1fc8f", size = 9545617, upload-time = "2026-12-17T08:54:38.965Z" },
+    { url = "https://files.pythonhosted.org/packages/bd/aa/407faa2bc228de78f27835d6b5a764b73c5e82a440911fc7cb81cbf827c0/matrix_synapse-1.167.1-pp311-pypy311_pp73-manylinux_2_28_aarch64.whl", hash = "sha256:e50ea550f0ff27de244b2878d7a2ee282c12f2d3018501dd57f988ccff5de251", size = 9362946, upload-time = "2026-12-17T08:54:41.048Z" },
+    { url = "https://files.pythonhosted.org/packages/67/63/5d601311fbb04004e94185f493d6492f6d3bd7cc1a632e4024be966892a6/matrix_synapse-1.167.1-pp311-pypy311_pp73-manylinux_2_28_x86_64.whl", hash = "sha256:c5ed81fdda17de4f7a391ae688e94a4e70e0d1414977b6875ddd79ea15ce400d", size = 9260134, upload-time = "2026-12-17T08:54:43.063Z" },
 ]
 
 [[package]]
@@ -1966,7 +1967,7 @@ wheels = [
 
 [[package]]
 name = "synapse-dist"
-version = "1.2.3+261227"
+version = "1.2.4+261227"
 source = { virtual = "." }
 dependencies = [
     { name = "authlib" },
@@ -1983,7 +1984,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "authlib", specifier = ">=1.6.9" },
-    { name = "matrix-synapse", specifier = ">=1.141.0" },
+    { name = "matrix-synapse", specifier = ">=1.167.1" },
     { name = "psycopg2-binary", specifier = ">=2.9.11" },
 ]
 

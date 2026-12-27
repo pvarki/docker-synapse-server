@@ -26,7 +26,9 @@ authlib==1.9.1 \
 automat==25.4.16 \
     --hash=sha256:0017591a5477066e90d26b0e696ddc143baafd87b588cfac8100bc6be9634de0 \
     --hash=sha256:04e9bce696a8d5671ee698005af6e5a9fa15354140a87f4870744604dcdd3ba1
-    # via twisted
+    # via
+    #   matrix-synapse
+    #   twisted
 bcrypt==5.0.0 \
     --hash=sha256:046ad6db88edb3c5ece4369af997938fb1c19d6a699b9c1b27b0db432faae4c4 \
     --hash=sha256:0c418ca99fd47e9c59a301744d63328f17798b5947b0f791e9af3c1c499c2d0a \
@@ -713,14 +715,14 @@ matrix-common==1.3.0 \
     --hash=sha256:524e2785b9b03be4d15f3a8a6b857c5b6af68791ffb1b9918f0ad299abc4db20 \
     --hash=sha256:62e121cccd9f243417b57ec37a76dc44aeb198a7a5c67afd6b8275992ff2abd1
     # via matrix-synapse
-matrix-synapse==1.163.2 \
-    --hash=sha256:08b47beef92c1e25bcb1a4a36ae3c2a4220dfddd183f11918a3382155eb04dea \
-    --hash=sha256:4583f1cb8ae6e257c67b752148c3f5ec16ccf7d6cc5d8375d88a14ac20f8effe \
-    --hash=sha256:6cecae98b6e1b55dd68e689329cf1677cba103d4160c320f04b26bd081ff1558 \
-    --hash=sha256:6eb047b05938cfb1ba5eb64f5bfaf5e595dad679b1a405a7e2c267838045cfc1 \
-    --hash=sha256:785df8ab9b9d5dcf6fed39eafa24937b8e18d43f5fccff403485701e275a03b0 \
-    --hash=sha256:8b1b44119b5b4ff48c8a347dca7b8acf61d29f1d4d26fc916e753f61ffe98d2d \
-    --hash=sha256:b0a1eb7d746e9356a6b73832908a92401ccba0c44ef371cf8f7b81f305af4594
+matrix-synapse==1.167.1 \
+    --hash=sha256:1508e98e60b2af92b290bc2e5b4d8534e47c49fbe9c63e159132504d87a1fc8f \
+    --hash=sha256:32cee1ea957308e41df22b7f874cd59aab47584d41fd8ee431437563fb66d038 \
+    --hash=sha256:3d7afd2cd64990e86aac6c26b1f4619a721192801725cf7bf0389ef0ed9a23b3 \
+    --hash=sha256:996b600e894d2e0dc6c0e27214451067547839eee62a6946541a31a6d8001de1 \
+    --hash=sha256:c5ed81fdda17de4f7a391ae688e94a4e70e0d1414977b6875ddd79ea15ce400d \
+    --hash=sha256:e50ea550f0ff27de244b2878d7a2ee282c12f2d3018501dd57f988ccff5de251 \
+    --hash=sha256:fa5e590af3335885241e3fe3c90861b73e1fb188fb461f0f568e35ccdd6a515f
     # via synapse-dist
 mdurl==0.1.2 \
     --hash=sha256:84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8 \

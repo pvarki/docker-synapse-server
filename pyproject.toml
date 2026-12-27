@@ -1,12 +1,12 @@
 [project]
 name = "synapse-dist"
-version = "1.2.3+261227"
+version = "1.2.4+261227"
 description = "Helper package to lock deps for building Synapse container"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "authlib>=1.6.9",
-    "matrix-synapse>=1.141.0",
+    "matrix-synapse>=1.167.1",
     "psycopg2-binary>=2.9.11",
 ]
 
