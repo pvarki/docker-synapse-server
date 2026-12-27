@@ -1,4 +1,4 @@
-version: 1.2.3+261227
+version: 1.2.4+261227
 
 server_name: "${SERVER_DOMAIN}"
 public_baseurl: "${SYNAPSE_PUBLIC_BASEURL}"
